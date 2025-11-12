@@ -1,0 +1,115 @@
+@import 'tailwindcss';
+
+@theme inline {
+  --font-playfairDisplay: var(--font-playfairDisplay);
+  --font-raleway: var(--font-raleway);
+  --color-off-white-lightest: var(--off-white-lightest);
+  --color-off-white-light: var(--off-white-light);
+  --color-off-white-pure: var(--off-white-pure);
+  --color-off-white-medium: var(--off-white-medium);
+  --color-off-white-dark: var(--off-white-dark);
+  --color-green-lightest: var(--green-lightest);
+  --color-green-light: var(--green-light);
+  --color-green-pure: var(--green-pure);
+  --color-green-medium: var(--green-medium);
+  --color-green-dark: var(--green-dark);
+  --color-red-lightest: var(--red-lightest);
+  --color-red-light: var(--red-light);
+  --color-red-pure: var(--red-pure);
+  --color-red-medium: var(--red-medium);
+  --color-red-dark: var(--red-dark);
+  --color-orange-lightest: var(--orange-lightest);
+  --color-orange-light: var(--orange-light);
+  --color-orange-pure: var(--orange-pure);
+  --color-orange-medium: var(--orange-medium);
+  --color-orange-dark: var(--orange-dark);
+  --color-blue-lightest: var(--blue-lightest);
+  --color-blue-light: var(--blue-light);
+  --color-blue-pure: var(--blue-pure);
+  --color-blue-medium: var(--blue-medium);
+  --color-blue-dark: var(--blue-dark);
+  --color-ds-gray-100: var(--ds-gray-100);
+  --color-ds-gray-200: var(--ds-gray-200);
+  --color-ds-gray-300: var(--ds-gray-300);
+  --color-ds-gray-400: var(--ds-gray-400);
+  --color-ds-gray-500: var(--ds-gray-500);
+  --color-ds-gray-600: var(--ds-gray-600);
+  --color-ds-gray-700: var(--ds-gray-700);
+  --color-ds-gray-800: var(--ds-gray-800);
+  --color-ds-gray-900: var(--ds-gray-900);
+  --color-ds-gray-950: var(--ds-gray-950);
+}
+
+:root {
+  --off-white-lightest: #fcfbfa;
+  --off-white-light: #faf7f3;
+  --off-white-pure: #ebe4d4;
+  --off-white-medium: #31281c;
+  --off-white-dark: #100d09;
+  --green-lightest: #edf2ed;
+  --green-light: #b2c8b1;
+  --green-pure: #759d74;
+  --green-medium: #334833;
+  --green-dark: #1e2a1e;
+  --red-lightest: #efe1e1;
+  --red-light: #cc9e9e;
+  --red-pure: #050505;
+  --red-medium: #673737;
+  --red-dark: #251313;
+  --orange-lightest: #f7e8d9;
+  --orange-light: #ecc8a2;
+  --orange-pure: #db9750;
+  --orange-medium: #a16221;
+  --orange-dark: #503111;
+  --blue-lightest: #dfe5ec;
+  --blue-light: #a0b0c5;
+  --blue-pure: #4e6380;
+  --blue-medium: #3a4a5f;
+  --blue-dark: #131920;
+  --ds-gray-100: #f4f4f5;
+  --ds-gray-200: #e7e7e9;
+  --ds-gray-300: #cccdd1;
+  --ds-gray-400: #b1b2b9;
+  --ds-gray-500: #9698a1;
+  --ds-gray-600: #858689;
+  --ds-gray-700: #6c6d70;
+  --ds-gray-800: #535458;
+  --ds-gray-900: #333439;
+  --ds-gray-950: #1a1b1e;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE e Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari e Opera */
+}
+
+.no-grab-images {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.float-animate {
+  animation: float 5s ease-in-out infinite;
+}
+
+

@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+
+# Build
+.next
+out
+build
+dist
+
+# Cache
+.cache
+.turbo
+
+# Outros
+.env*
+*.log
+.DS_Store
+coverage
+public
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
