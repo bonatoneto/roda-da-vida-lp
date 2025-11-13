@@ -1,6 +1,6 @@
 export default function VideoSection() {
   return (
-    <section className='h-dvh w-full'>
+    <section id='video' className='h-dvh w-full'>
       <video
         className='absolute h-full min-h-dvh w-full object-cover object-center'
         autoPlay

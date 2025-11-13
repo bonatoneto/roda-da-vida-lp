@@ -20,7 +20,7 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const button = tv({
-    base: 'font-raleway text-base sm:text-lg text-center font-medium p-2 sm:p-4 rounded-full w-full lg:max-w-90 cursor-pointer transition-all duration-200',
+    base: 'font-raleway text-base sm:text-lg text-center font-medium p-4 rounded-full w-full lg:max-w-90 cursor-pointer transition-all duration-200',
     variants: {
       color: {
         primary: 'bg-green-medium text-ds-gray-100 hover:bg-green-pure',

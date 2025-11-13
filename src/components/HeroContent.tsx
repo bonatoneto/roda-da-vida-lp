@@ -34,9 +34,9 @@ export default function HeroContent() {
 
   return (
     <>
-      <div ref={contentRef} className='relative mt-14 w-full'>
+      <div ref={contentRef} className='relative mt-8 w-full md:mt-14'>
         <h2
-          className={`font-playfairDisplay text-blue-dark max-w-[600px] text-[80px] leading-24 tracking-tight transition-opacity duration-5000 ease-out ${
+          className={`font-playfairDisplay text-blue-dark max-w-full text-6xl leading-tight tracking-tight transition-opacity duration-5000 ease-out sm:text-5xl md:max-w-[600px] md:text-6xl lg:text-[80px] lg:leading-24 ${
             isVisible ? 'opacity-100' : 'opacity-0'
           }`}
           style={{
@@ -47,10 +47,10 @@ export default function HeroContent() {
           <span className='italic'>está pedindo</span> de você.{' '}
         </h2>
       </div>
-      <div className='flex w-full flex-col items-end'>
-        <div className='flex flex-col gap-8'>
+      <div className='mt-8 flex w-full flex-col items-start md:items-end'>
+        <div className='flex w-full flex-col gap-6 md:w-auto md:gap-8'>
           <p
-            className={`font-raleway text-ds-gray-950 mt-6 max-w-md text-lg leading-7 transition-opacity duration-5000 ease-out ${
+            className={`font-raleway text-ds-gray-950 max-w-full text-base leading-6 transition-opacity duration-5000 ease-out sm:text-lg sm:leading-7 md:max-w-md ${
               isVisible ? 'opacity-100' : 'opacity-0'
             }`}
             style={{

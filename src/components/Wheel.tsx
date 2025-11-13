@@ -28,8 +28,20 @@ const FILL_RATIOS = [0.8, 0.6, 0.9, 0.5, 0.7, 0.85, 0.4, 0.95];
 
 const NUM_CATEGORIES = CATEGORY_IMAGES.length;
 const NUM_ITEMS_PER_CATEGORY = 8;
-const WHEEL_SIZE = 700;
-const TOTAL_SIZE = 1100;
+
+// Responsive sizes
+const getResponsiveSizes = () => {
+  if (typeof window === 'undefined') {
+    return { wheelSize: 700, totalSize: 1100, iconSize: 120 };
+  }
+
+  const isMobile = window.innerWidth < 1024;
+  return {
+    wheelSize: isMobile ? 450 : 700,
+    totalSize: isMobile ? 650 : 1100,
+    iconSize: isMobile ? 80 : 120,
+  };
+};
 
 function getPieSegments(num: number) {
   const angle = 360 / num;
@@ -82,13 +94,22 @@ function describeArc(
 }
 
 export default function Wheel() {
+  const [sizes, setSizes] = useState({
+    wheelSize: 700,
+    totalSize: 1100,
+    iconSize: 120,
+  });
+
+  const WHEEL_SIZE = sizes.wheelSize;
+  const TOTAL_SIZE = sizes.totalSize;
+  const ICON_SIZE = sizes.iconSize;
+
   const wheelRadius = WHEEL_SIZE / 2 - 10;
   const wheelCenter = WHEEL_SIZE / 2;
   const totalCenter = TOTAL_SIZE / 2;
   const segments = getPieSegments(NUM_CATEGORIES);
   const levelWidth = wheelRadius / NUM_ITEMS_PER_CATEGORY;
-  const iconRadius = wheelRadius + 120;
-  const iconSize = 120;
+  const iconRadius = wheelRadius + (ICON_SIZE === 80 ? 60 : 120);
 
   const wheelRef = useRef<HTMLDivElement>(null);
   const [isInView, setIsInView] = useState(false);
@@ -103,6 +124,14 @@ export default function Wheel() {
   );
   const [allIconsVisible, setAllIconsVisible] = useState(false);
   const [rotationAngle, setRotationAngle] = useState(0);
+
+  useEffect(() => {
+    const updateSizes = () => setSizes(getResponsiveSizes());
+    updateSizes();
+
+    window.addEventListener('resize', updateSizes);
+    return () => window.removeEventListener('resize', updateSizes);
+  }, []);
 
   useEffect(() => {
     const currentRef = wheelRef.current;
@@ -344,10 +373,10 @@ export default function Wheel() {
               >
                 <image
                   href={CATEGORY_ICONS[catIdx]}
-                  x={cx - iconSize / 2}
-                  y={cy - iconSize / 2}
-                  width={iconSize}
-                  height={iconSize}
+                  x={cx - ICON_SIZE / 2}
+                  y={cy - ICON_SIZE / 2}
+                  width={ICON_SIZE}
+                  height={ICON_SIZE}
                   preserveAspectRatio='xMidYMid meet'
                   style={{
                     opacity: isVisible ? 1 : 0,

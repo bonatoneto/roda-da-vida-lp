@@ -5,16 +5,17 @@ import Container from './Container';
 
 export default function Footer() {
   return (
-    <footer className='my-25'>
+    <footer className='my-12 md:my-25'>
       <Container>
-        <div className='border-ds-gray-300 flex w-full justify-between border-b py-6'>
+        <div className='border-ds-gray-300 flex w-full flex-col items-center justify-between gap-6 border-b py-6 md:flex-row md:gap-0'>
           <Image
             src='/assets/camila-capel-logo.svg'
             alt='Camila Capel Logo'
             width={288}
             height={52}
+            className='h-auto w-48 md:w-72'
           />
-          <div className='flex items-center gap-2'>
+          <div className='flex items-center gap-3 md:gap-2'>
             <Link
               href='https://www.instagram.com/camila_capel/'
               target='_blank'
@@ -82,7 +83,7 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-        <small className='font-raleway text-ds-gray-500 flex w-full justify-end py-6 text-end text-xs font-medium'>
+        <small className='font-raleway text-ds-gray-500 flex w-full justify-center py-6 text-center text-xs font-medium md:justify-end md:text-end'>
           Roda da Vida | All rights reserved.| Copyright © 2025
         </small>
       </Container>

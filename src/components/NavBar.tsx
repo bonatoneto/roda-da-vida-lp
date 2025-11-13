@@ -1,6 +1,8 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 import Button from './Button';
+import MobileMenu from './MobileMenu';
 
 type NavLink = {
   id?: number;
@@ -13,64 +15,73 @@ export default function NavBar() {
     {
       id: 1,
       title: 'Video',
-      href: '#',
+      href: '#video',
     },
     {
       id: 2,
       title: 'Reconexão',
-      href: '#',
+      href: '#reconexao',
     },
     {
       id: 3,
       title: 'Benefícios',
-      href: '#',
+      href: '#beneficios',
     },
     {
       id: 4,
       title: 'Depoimentos',
-      href: '#',
+      href: '#depoimentos',
     },
     {
       id: 5,
       title: 'FAQ',
-      href: '#',
+      href: '#faq',
     },
   ];
 
   return (
     <nav className='flex w-full items-center justify-between'>
-      <div className='flex items-center gap-4'>
+      <div className='flex items-center gap-2 sm:gap-4'>
         <Image
-          className='min-h-14 min-w-12'
+          className='h-10 min-h-10 w-8 min-w-8 sm:h-14 sm:min-h-14 sm:w-12 sm:min-w-12'
           src='/assets/autoconhecer.svg'
           alt='autoconhecer'
           width={48}
           height={56}
         />
-        <div className='bg-ds-gray-300 my-1 h-10 min-w-px' />
+        <div className='bg-ds-gray-300 my-1 h-8 min-w-px sm:h-10' />
         <Image
-          className='min-h-14 min-w-14'
+          className='h-10 min-h-10 w-10 min-w-10 sm:h-14 sm:min-h-14 sm:w-14 sm:min-w-14'
           src='/assets/camilacapel.svg'
           alt='camilacapel'
           width={56}
           height={56}
         />
       </div>
-      <ul className='font-raleway flex gap-10 px-6 text-xl'>
+
+      {/* Desktop Menu */}
+      <ul className='font-raleway hidden gap-6 px-4 text-lg lg:flex xl:gap-10 xl:text-xl'>
         {navLinks.map(link => (
           <li key={link.id}>
-            <a
+            <Link
               className='transition-all duration-200 hover:cursor-pointer hover:font-medium'
               href={link.href}
             >
               {link.title}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>
-      <Button href='#' variant='primary'>
-        Agendar
-      </Button>
+
+      {/* Desktop Button */}
+      <div className='hidden lg:block'>
+        <Button href='#' variant='primary'>
+          Agendar
+        </Button>
+      </div>
+
+      {/* Mobile Menu */}
+      <MobileMenu navLinks={navLinks} />
     </nav>
   );
 }

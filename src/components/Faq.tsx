@@ -82,10 +82,10 @@ export default function Faq() {
 
   const accordionItems = FAQ_ITEMS || defaultItems;
   return (
-    <section>
+    <section id='faq'>
       <Container>
         <div className='flex w-full flex-col items-center justify-center gap-14'>
-          <h2 className='font-playfairDisplay text-[4rem]'>
+          <h2 className='font-playfairDisplay text-[4rem] leading-[120%]'>
             Perguntas <span className='italic'>Frequentes</span>
           </h2>
           <ul className='flex w-full flex-col'>

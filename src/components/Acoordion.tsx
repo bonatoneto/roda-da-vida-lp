@@ -22,12 +22,14 @@ export default function Accordion({ items }: AccordionProps) {
       <div className='w-full overflow-hidden'>
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className={`font-raleway border-ds-gray-300 duration-200˝= flex w-full cursor-pointer items-center justify-center gap-4 py-8 text-xl leading-[120%] transition-all select-none ${isOpen ? 'text-ds-gray-500' : 'text-off-white-dark'}`}
+          className={`font-raleway border-ds-gray-300 duration-200˝= flex w-full cursor-pointer items-center justify-center gap-2 py-6 text-base leading-[120%] transition-all select-none sm:gap-4 sm:py-8 sm:text-xl ${isOpen ? 'text-ds-gray-500' : 'text-off-white-dark'}`}
         >
-          <span>#{`${items.id <= 9 ? '0' : ''}${items.id}`}</span>
+          <span className='text-sm sm:text-base'>
+            #{`${items.id <= 9 ? '0' : ''}${items.id}`}
+          </span>
           <h4 className='flex-1 text-center'>{items.title}</h4>
           <motion.span
-            className='text-off-white-dark flex h-6 w-6 items-center justify-center'
+            className='text-off-white-dark flex h-5 w-5 items-center justify-center sm:h-6 sm:w-6'
             animate={{ rotate: isOpen ? 45 : 0 }}
             transition={{ duration: 0.3 }}
             aria-hidden='true'
@@ -57,8 +59,10 @@ export default function Accordion({ items }: AccordionProps) {
               transition={{ duration: 0.5, ease: 'easeInOut' }}
               className='flex w-full justify-center overflow-hidden'
             >
-              <div className='flex w-full max-w-3xl justify-center px-16 pb-8'>
-                <p className='text-off-white-dark'>{items.content}</p>
+              <div className='flex w-full max-w-3xl justify-center px-4 pb-6 sm:px-16 sm:pb-8'>
+                <p className='text-off-white-dark text-sm sm:text-base'>
+                  {items.content}
+                </p>
               </div>
             </motion.div>
           )}
