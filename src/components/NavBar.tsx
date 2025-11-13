@@ -60,7 +60,7 @@ export default function NavBar() {
       </div>
 
       {/* Desktop Menu */}
-      <ul className='font-raleway hidden gap-6 px-4 text-lg lg:flex xl:gap-10 xl:text-xl'>
+      <ul className='font-raleway hidden gap-6 px-4 text-lg xl:flex xl:gap-10 xl:text-xl'>
         {navLinks.map(link => (
           <li key={link.id}>
             <Link
@@ -74,9 +74,9 @@ export default function NavBar() {
       </ul>
 
       {/* Desktop Button */}
-      <div className='hidden lg:block'>
+      <div className='hidden xl:block'>
         <Button href='#' variant='primary'>
-          Agendar
+          Fazer meu diagnóstico gratuito
         </Button>
       </div>
 

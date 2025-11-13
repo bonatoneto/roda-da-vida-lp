@@ -36,7 +36,7 @@ export default function MobileMenu({ navLinks }: MobileMenuProps) {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className='z-100 flex h-10 w-10 flex-col items-center justify-center gap-1.5 lg:hidden'
+        className='z-100 flex h-10 w-10 flex-col items-center justify-center gap-1.5 xl:hidden'
         aria-label='Menu'
       >
         <motion.span
@@ -60,7 +60,7 @@ export default function MobileMenu({ navLinks }: MobileMenuProps) {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ duration: 0.3 }}
-            className='bg-off-white-pure fixed inset-0 z-90 flex flex-col items-center justify-center gap-8 p-6 lg:hidden'
+            className='bg-off-white-pure fixed inset-0 z-90 flex flex-col items-center justify-center gap-8 p-6 xl:hidden'
           >
             <ul className='font-raleway flex flex-col gap-6 text-center text-2xl'>
               {navLinks.map(link => (

@@ -55,7 +55,7 @@ export default function StepsSection() {
             ))}
           </ul>
 
-          <Button variant='primary' href='x'>
+          <Button variant='primary' href='#'>
             Quero meu diagnóstico agora
           </Button>
         </div>

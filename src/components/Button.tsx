@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react';
 
 import { cn } from '@/lib/cn';
@@ -9,7 +10,7 @@ type ButtonProps = {
   variant: 'primary' | 'secondary' | 'disabled';
   isDisabled?: boolean;
   className?: string;
-  href?: string;
+  href: string;
 } & React.AnchorHTMLAttributes<HTMLAnchorElement>;
 
 export default function Button({
@@ -20,7 +21,7 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const button = tv({
-    base: 'font-raleway text-base sm:text-lg text-center font-medium p-4 rounded-full w-full lg:max-w-90 cursor-pointer transition-all duration-200',
+    base: 'font-raleway text-base sm:text-lg text-center font-medium py-4 xl:px-10 p-4 rounded-full w-full lg:max-w-90 cursor-pointer transition-all duration-200',
     variants: {
       color: {
         primary: 'bg-green-medium text-ds-gray-100 hover:bg-green-pure',
@@ -39,8 +40,8 @@ export default function Button({
   );
 
   return (
-    <a href={href} className={buttonClass} {...props}>
+    <Link href={href} className={buttonClass} {...props}>
       {children}
-    </a>
+    </Link>
   );
 }
