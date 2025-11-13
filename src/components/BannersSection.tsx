@@ -22,7 +22,7 @@ export default function BannersSection() {
           />
           <div className='relative rounded-3xl bg-[linear-gradient(97deg,#FDF8EA_0%,#FFF3D9_100%)] p-6 pb-32 md:overflow-hidden'>
             <Image
-              className='float-animate-primary absolute -right-12 -bottom-23 scale-65 sm:scale-100 md:-bottom-2'
+              className='float-animate-primary absolute -right-12 -bottom-23 scale-55 sm:scale-100 md:-bottom-2'
               src='/assets/ipad.png'
               alt='Imagem de um iPad mostrando a Roda da Vida preenchida.'
               width={343}

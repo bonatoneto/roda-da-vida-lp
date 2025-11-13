@@ -29,11 +29,11 @@ export default function StepsSection() {
           {/* Mobile/Tablet Layout */}
           <ul className='flex w-full flex-col gap-8 lg:hidden'>
             {STEP.map(step => (
-              <li key={step.id} className='h-fill flex items-start gap-4'>
-                <div className='font-playfairDisplay text-orange-light relative bottom-4 shrink-0 text-8xl'>
-                  <span className='leading-none'>{step.id}</span>
+              <li key={step.id} className='flex h-full items-start gap-4'>
+                <div className='font-playfairDisplay text-orange-light relative bottom-6 shrink-0 text-8xl'>
+                  <span>{step.id}</span>
                 </div>
-                <p className='h-fill flex items-center text-base leading-6'>
+                <p className='flex h-full items-center pr-6 text-base leading-6'>
                   {step.text}
                 </p>
               </li>
