@@ -99,7 +99,7 @@ body {
   -webkit-user-drag: none;
 }
 
-@keyframes float {
+@keyframes float-primary {
   0%, 100% {
     transform: translateY(0);
   }
@@ -108,8 +108,21 @@ body {
   }
 }
 
-.float-animate {
-  animation: float 5s ease-in-out infinite;
+@keyframes float-secondary {
+  0%, 100% {
+    transform: translateY(-20);
+  }
+  50% {
+    transform: translateY(0px);
+  }
+}
+
+.float-animate-primary {
+  animation: float-primary 5s ease-in-out infinite;
+}
+
+.float-animate-secondary {
+  animation: float-secondary 5s ease-in-out infinite;
 }
 
 

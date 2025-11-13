@@ -23,7 +23,7 @@ export default function BannersSection() {
           />
           <div className='relative col-start-4 col-end-13 row-start-1 rounded-3xl bg-[linear-gradient(97deg,#FDF8EA_0%,#FFF3D9_100%)]'>
             <Image
-              className='float-animate absolute -top-20 -right-12'
+              className='float-animate-primary absolute -top-20 -right-12'
               src='/assets/ipad.png'
               alt='Imagem de um iPad mostrando a Roda da Vida preenchida.'
               width={343}
@@ -54,21 +54,21 @@ export default function BannersSection() {
           </div>
           <div className='relative col-start-10 col-end-13 row-start-2 max-h-[308px] rounded-3xl bg-[rgba(51,72,51,0.08)] p-6'>
             <Image
-              className='float-animate absolute -top-2 right-12'
+              className='float-animate-primary absolute -top-2 right-12'
               src='/assets/banner-icon-camila-capel.png'
               alt='Ícone de Camila Capel'
               width={105}
               height={105}
             />
             <Image
-              className='float-animate absolute top-1/3 -left-4'
+              className='float-animate-secondary absolute top-1/3 -left-4'
               src='/assets/banner-icon-autoconhecer.png'
               alt='Ícone 2'
               width={105}
               height={105}
             />
             <Image
-              className='float-animate absolute right-5 -bottom-6'
+              className='float-animate-secondary absolute right-5 -bottom-6'
               src='/assets/banner-icon.png'
               alt='Ícone 1'
               width={105}
